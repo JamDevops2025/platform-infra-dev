@@ -1,0 +1,26 @@
+version: "3.9"
+services:
+  api-gateway:
+    build: ./api-gateway
+    ports:
+      - "3000:3000"
+    depends_on:
+      - user-management
+      - logging-monitoring
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3001:3000"
+    depends_on:
+      - api-gateway
+
+  user-management:
+    build: ./user-management
+    ports:
+      - "3002:3000"
+
+  logging-monitoring:
+    build: ./logging-monitoring
+    ports:
+      - "3003:3000"

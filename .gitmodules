@@ -1,0 +1,12 @@
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/servicegrupoconsulticteamB/ApiGatewayMicroservice_BE.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/servicegrupoconsulticteamFE/UIManagementMicroservice_FE.git
+[submodule "user-management"]
+	path = user-management
+	url = https://github.com/servicegrupoconsulticteamA/UserManagementMicroservice_BE.git
+[submodule "logging-monitoring"]
+	path = logging-monitoring
+	url = https://github.com/servicegrupoconsulticteamC/LoggingMonitoringMicroservice_BE.git
